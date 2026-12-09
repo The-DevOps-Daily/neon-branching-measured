@@ -1,0 +1,126 @@
+{
+  "measuredAt": "2026-12-09T00:40:21.363Z",
+  "region": "aws-eu-central-1",
+  "pgVersion": 18,
+  "parent": {
+    "size": "large",
+    "maxId": 15000000,
+    "dbBytes": 5072289792
+  },
+  "summary": {
+    "apiMs": {
+      "n": 10,
+      "min": 506,
+      "median": 542.5,
+      "p90": 631,
+      "max": 651
+    },
+    "opsDoneMs": {
+      "n": 10,
+      "min": 1680,
+      "median": 1821.5,
+      "p90": 2211,
+      "max": 2244
+    },
+    "firstQueryMs": {
+      "n": 10,
+      "min": 1412,
+      "median": 1492,
+      "p90": 1886,
+      "max": 1893
+    },
+    "allSameData": true
+  },
+  "samples": [
+    {
+      "run": 1,
+      "apiMs": 651,
+      "opsDoneMs": 1843,
+      "firstQueryMs": 1587,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 2,
+      "apiMs": 527,
+      "opsDoneMs": 2187,
+      "firstQueryMs": 1893,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 3,
+      "apiMs": 528,
+      "opsDoneMs": 2211,
+      "firstQueryMs": 1439,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 4,
+      "apiMs": 506,
+      "opsDoneMs": 2124,
+      "firstQueryMs": 1886,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 5,
+      "apiMs": 557,
+      "opsDoneMs": 1744,
+      "firstQueryMs": 1503,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 6,
+      "apiMs": 520,
+      "opsDoneMs": 1681,
+      "firstQueryMs": 1419,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 7,
+      "apiMs": 631,
+      "opsDoneMs": 2244,
+      "firstQueryMs": 1511,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 8,
+      "apiMs": 601,
+      "opsDoneMs": 1800,
+      "firstQueryMs": 1481,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 9,
+      "apiMs": 574,
+      "opsDoneMs": 1724,
+      "firstQueryMs": 1434,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    },
+    {
+      "run": 10,
+      "apiMs": 528,
+      "opsDoneMs": 1680,
+      "firstQueryMs": 1412,
+      "connectAttempts": 1,
+      "sameData": true,
+      "branchDbBytes": 5072289792
+    }
+  ]
+}

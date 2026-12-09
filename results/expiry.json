@@ -1,0 +1,27 @@
+{
+  "measuredAt": "2026-12-09T00:45:52.577Z",
+  "minutes": 3,
+  "pollEverySeconds": 5,
+  "branches": [
+    {
+      "how": "expires_at on create",
+      "id": "br-winter-silence-bgkiqbtk",
+      "endpointId": "ep-aged-credit-bg28oiw2",
+      "expiresAt": "2026-12-09T00:45:08Z",
+      "ttlSeconds": 179,
+      "goneAt": "2026-12-09T00:45:46.714Z",
+      "lagSeconds": 39,
+      "endpointGone": true
+    },
+    {
+      "how": "expires_at by PATCH",
+      "id": "br-dark-queen-bg4utffw",
+      "endpointId": "ep-broad-union-bgr5asxo",
+      "expiresAt": "2026-12-09T00:45:12Z",
+      "ttlSeconds": 180,
+      "goneAt": "2026-12-09T00:45:47.287Z",
+      "lagSeconds": 35,
+      "endpointGone": true
+    }
+  ]
+}

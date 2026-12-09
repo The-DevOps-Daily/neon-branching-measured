@@ -1,0 +1,20 @@
+{
+  "name": "neon-branching-measured",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "setup": "node scripts/01-setup.mjs",
+    "seed": "node scripts/02-seed.mjs",
+    "branch": "node scripts/03-branch.mjs",
+    "cold": "node scripts/04-cold-start.mjs",
+    "expiry": "node scripts/05-expiry.mjs",
+    "idle": "node scripts/06-idle.mjs",
+    "report": "node scripts/07-report.mjs",
+    "costs": "node scripts/08-costs.mjs",
+    "cleanup": "node scripts/99-cleanup.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}

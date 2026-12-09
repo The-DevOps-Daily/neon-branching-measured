@@ -1,0 +1,82 @@
+{
+  "measuredAt": "2026-12-09T00:41:22.462Z",
+  "region": "aws-eu-central-1",
+  "summary": {
+    "coldMs": {
+      "n": 10,
+      "min": 887,
+      "median": 962,
+      "p90": 1028,
+      "max": 1413
+    },
+    "warmMs": {
+      "n": 10,
+      "min": 298,
+      "median": 330.5,
+      "p90": 356,
+      "max": 357
+    }
+  },
+  "samples": [
+    {
+      "run": 1,
+      "coldMs": 1028,
+      "warmMs": 337,
+      "attempts": 1
+    },
+    {
+      "run": 2,
+      "coldMs": 994,
+      "warmMs": 356,
+      "attempts": 1
+    },
+    {
+      "run": 3,
+      "coldMs": 1413,
+      "warmMs": 298,
+      "attempts": 1
+    },
+    {
+      "run": 4,
+      "coldMs": 929,
+      "warmMs": 335,
+      "attempts": 1
+    },
+    {
+      "run": 5,
+      "coldMs": 972,
+      "warmMs": 357,
+      "attempts": 1
+    },
+    {
+      "run": 6,
+      "coldMs": 952,
+      "warmMs": 302,
+      "attempts": 1
+    },
+    {
+      "run": 7,
+      "coldMs": 901,
+      "warmMs": 308,
+      "attempts": 1
+    },
+    {
+      "run": 8,
+      "coldMs": 989,
+      "warmMs": 326,
+      "attempts": 1
+    },
+    {
+      "run": 9,
+      "coldMs": 887,
+      "warmMs": 338,
+      "attempts": 1
+    },
+    {
+      "run": 10,
+      "coldMs": 952,
+      "warmMs": 311,
+      "attempts": 1
+    }
+  ]
+}

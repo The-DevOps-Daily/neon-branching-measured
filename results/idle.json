@@ -1,0 +1,152 @@
+{
+  "measuredAt": "2026-12-09T00:48:28.969Z",
+  "suspendTimeoutSeconds": 60,
+  "idleAfterSeconds": 79,
+  "pollEverySeconds": 15,
+  "timeline": [
+    {
+      "secondsSinceLastQuery": 1,
+      "state": "active",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 16,
+      "state": "active",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 32,
+      "state": "active",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 47,
+      "state": "active",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 63,
+      "state": "active",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 79,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 94,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 110,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 126,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 141,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 157,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 173,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 188,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 204,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 219,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 235,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 251,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 266,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 282,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 298,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 313,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 329,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 344,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    },
+    {
+      "secondsSinceLastQuery": 360,
+      "state": "idle",
+      "computeTimeSeconds": 0,
+      "activeTimeSeconds": 0
+    }
+  ]
+}
