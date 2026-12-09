@@ -1,0 +1,8 @@
+large parent: max(id)=15015000, 5.07 GB
+{"run":1,"apiMs":1023,"opsDoneMs":2706,"firstQueryMs":2633,"connectAttempts":1,"sameData":true,"branchDbBytes":5072625664}
+{"run":2,"apiMs":563,"opsDoneMs":2193,"firstQueryMs":1639,"connectAttempts":1,"sameData":true,"branchDbBytes":5072625664}
+{"run":3,"apiMs":508,"opsDoneMs":3131,"firstQueryMs":3656,"connectAttempts":1,"sameData":true,"branchDbBytes":5072625664}
+{"run":4,"apiMs":551,"opsDoneMs":1717,"firstQueryMs":1644,"connectAttempts":1,"sameData":true,"branchDbBytes":5072625664}
+{"run":5,"apiMs":513,"opsDoneMs":2153,"firstQueryMs":2052,"connectAttempts":1,"sameData":true,"branchDbBytes":5072625664}
+wrote ./results/branch-large.json
+EXIT 0

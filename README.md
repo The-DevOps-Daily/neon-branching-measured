@@ -4,7 +4,8 @@ Scripts and raw results for the DevOps Daily post
 [Best Branching Databases in 2027](https://devops-daily.com/posts/best-branching-databases-2027):
 how long a Neon branch takes at 40 MB and at 5 GB, whether it has the parent's data, how
 long a suspended branch compute takes to wake, whether `expires_at` deletes a branch on
-time, and when an idle compute shuts down. Plus a small cost model for 20 to 100 branches
+time, when an idle compute shuts down, how long a reset from the parent takes, and how long
+a branch from a past point in time takes. Plus a small cost model for 20 to 100 branches
 on Neon, Xata, Supabase, PlanetScale and Turso.
 
 ## Results (9 December 2026, aws-eu-central-1, Postgres 18)
@@ -18,8 +19,18 @@ on Neon, Xata, Supabase, PlanetScale and Turso.
 | New connection + query on a running compute | about 330 ms (client outside AWS) |
 | Branch with a 3-minute `expires_at` | deleted 39 s and 35 s after the deadline, compute removed |
 | Compute with a 60 s suspend timeout | idle between 63 and 79 s after the last query |
+| Reset a child of the 5.07 GB parent from the parent, until a new connection sees the parent's new rows | median 3.05 s (7 runs, 2.88 to 3.10 s); child's own rows gone, host unchanged, 7 of 7 |
+| Branch of the 5.07 GB parent from a timestamp before a 1,000-row insert, request to first query | median 2.42 s (7 runs, 1.91 to 2.60 s); rows as of that time, 7 of 7 |
+| Branch of the 5.07 GB parent from now, same session as the two rows above | median 2.05 s (5 runs, 1.64 to 3.66 s) |
 
-Raw samples are in `results/`.
+Raw samples are in `results/`; console output of the later runs is in `logs/`.
+
+The first seven rows ran early on 9 December 2026 (UTC). The last three ran later that day on a new project built by the same scripts, with the same 5.07 GB parent
+(`results/reset-from-parent.json`, `results/branch-past-time.json`,
+`results/branch-large-same-session.json`; the branch script writes `branch-large.json`, so we
+renamed that run's file to keep the morning results). A first reset attempt was stopped and discarded:
+its check query counted all 15 million rows, so it timed a table scan, not the reset. The
+scripts now filter on the primary key.
 
 ## Run it
 
@@ -38,6 +49,8 @@ npm run branch -- large 10
 npm run cold -- large 10
 npm run expiry -- 3            # minutes until expires_at
 npm run idle -- 60 6           # suspend timeout in seconds, minutes to watch
+npm run reset -- 7             # reset a child of the large parent from the parent, 7 times
+npm run past -- 7              # branch the large parent from a past timestamp, 7 times
 npm run report
 npm run cleanup                # deletes the project
 ```

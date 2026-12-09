@@ -1,0 +1,11 @@
+child br-weathered-flower-bggal2d3
+{"run":1,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":534,"opsDoneMs":3154,"seesParentMs":2998,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":2,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":539,"opsDoneMs":2655,"seesParentMs":3103,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":3,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":461,"opsDoneMs":3073,"seesParentMs":2883,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":4,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":546,"opsDoneMs":3150,"seesParentMs":3009,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":5,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":540,"opsDoneMs":3130,"seesParentMs":3070,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":6,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":462,"opsDoneMs":3113,"seesParentMs":3049,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+{"run":7,"before":{"parentRowsOnChild":0,"childOwnRows":100},"apiMs":601,"opsDoneMs":2718,"seesParentMs":3090,"connectAttempts":1,"after":{"parentRowsOnChild":1000,"childOwnRows":0},"sameMaxId":true,"sameHost":true}
+deleted child br-weathered-flower-bggal2d3
+wrote ./results/reset-from-parent.json
+EXIT 0

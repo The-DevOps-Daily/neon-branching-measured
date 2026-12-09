@@ -1,0 +1,130 @@
+{
+  "measuredAt": "2026-12-09T07:39:07.717Z",
+  "region": "aws-eu-central-1",
+  "pgVersion": 18,
+  "parentDbBytes": 5072625664,
+  "summary": {
+    "apiMs": {
+      "n": 7,
+      "min": 537,
+      "median": 576,
+      "p90": 589,
+      "max": 727
+    },
+    "opsDoneMs": {
+      "n": 7,
+      "min": 1698,
+      "median": 2192,
+      "p90": 2239,
+      "max": 2424
+    },
+    "firstQueryMs": {
+      "n": 7,
+      "min": 1908,
+      "median": 2419,
+      "p90": 2473,
+      "max": 2598
+    },
+    "allAsOfT": true
+  },
+  "samples": [
+    {
+      "run": 1,
+      "pointInTime": "2026-12-09T07:37:20.325Z",
+      "insertCommittedAt": "2026-12-09T07:37:23.010Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 727,
+      "opsDoneMs": 2424,
+      "firstQueryMs": 2598,
+      "connectAttempts": 1,
+      "branchMaxId": 15008000,
+      "parentMaxIdAtT": 15008000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 2,
+      "pointInTime": "2026-12-09T07:37:35.804Z",
+      "insertCommittedAt": "2026-12-09T07:37:38.521Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 589,
+      "opsDoneMs": 2239,
+      "firstQueryMs": 2473,
+      "connectAttempts": 1,
+      "branchMaxId": 15009000,
+      "parentMaxIdAtT": 15009000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 3,
+      "pointInTime": "2026-12-09T07:37:51.767Z",
+      "insertCommittedAt": "2026-12-09T07:37:54.439Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 537,
+      "opsDoneMs": 1698,
+      "firstQueryMs": 1927,
+      "connectAttempts": 1,
+      "branchMaxId": 15010000,
+      "parentMaxIdAtT": 15010000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 4,
+      "pointInTime": "2026-12-09T07:38:07.022Z",
+      "insertCommittedAt": "2026-12-09T07:38:09.654Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 553,
+      "opsDoneMs": 2192,
+      "firstQueryMs": 2419,
+      "connectAttempts": 1,
+      "branchMaxId": 15011000,
+      "parentMaxIdAtT": 15011000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 5,
+      "pointInTime": "2026-12-09T07:38:22.739Z",
+      "insertCommittedAt": "2026-12-09T07:38:25.359Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 576,
+      "opsDoneMs": 1891,
+      "firstQueryMs": 2108,
+      "connectAttempts": 1,
+      "branchMaxId": 15012000,
+      "parentMaxIdAtT": 15012000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 6,
+      "pointInTime": "2026-12-09T07:38:38.144Z",
+      "insertCommittedAt": "2026-12-09T07:38:40.769Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 537,
+      "opsDoneMs": 2181,
+      "firstQueryMs": 1908,
+      "connectAttempts": 1,
+      "branchMaxId": 15013000,
+      "parentMaxIdAtT": 15013000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 7,
+      "pointInTime": "2026-12-09T07:38:53.157Z",
+      "insertCommittedAt": "2026-12-09T07:38:55.777Z",
+      "parentMarkedRows": 1000,
+      "apiMs": 585,
+      "opsDoneMs": 2236,
+      "firstQueryMs": 2463,
+      "connectAttempts": 1,
+      "branchMaxId": 15014000,
+      "parentMaxIdAtT": 15014000,
+      "branchMarkedRows": 0,
+      "asOfT": true
+    }
+  ]
+}

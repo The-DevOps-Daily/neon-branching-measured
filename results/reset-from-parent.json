@@ -1,0 +1,153 @@
+{
+  "measuredAt": "2026-12-09T07:37:14.863Z",
+  "region": "aws-eu-central-1",
+  "pgVersion": 18,
+  "parentDbBytes": 5072470016,
+  "summary": {
+    "apiMs": {
+      "n": 7,
+      "min": 461,
+      "median": 539,
+      "p90": 546,
+      "max": 601
+    },
+    "opsDoneMs": {
+      "n": 7,
+      "min": 2655,
+      "median": 3113,
+      "p90": 3150,
+      "max": 3154
+    },
+    "seesParentMs": {
+      "n": 7,
+      "min": 2883,
+      "median": 3049,
+      "p90": 3090,
+      "max": 3103
+    },
+    "allSeeParentRows": true,
+    "allLocalRowsGone": true,
+    "allSameHost": true
+  },
+  "samples": [
+    {
+      "run": 1,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 534,
+      "opsDoneMs": 3154,
+      "seesParentMs": 2998,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 2,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 539,
+      "opsDoneMs": 2655,
+      "seesParentMs": 3103,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 3,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 461,
+      "opsDoneMs": 3073,
+      "seesParentMs": 2883,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 4,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 546,
+      "opsDoneMs": 3150,
+      "seesParentMs": 3009,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 5,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 540,
+      "opsDoneMs": 3130,
+      "seesParentMs": 3070,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 6,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 462,
+      "opsDoneMs": 3113,
+      "seesParentMs": 3049,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    },
+    {
+      "run": 7,
+      "before": {
+        "parentRowsOnChild": 0,
+        "childOwnRows": 100
+      },
+      "apiMs": 601,
+      "opsDoneMs": 2718,
+      "seesParentMs": 3090,
+      "connectAttempts": 1,
+      "after": {
+        "parentRowsOnChild": 1000,
+        "childOwnRows": 0
+      },
+      "sameMaxId": true,
+      "sameHost": true
+    }
+  ]
+}
