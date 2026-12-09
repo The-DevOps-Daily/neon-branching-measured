@@ -22,12 +22,13 @@ on Neon, Xata, Supabase, PlanetScale and Turso.
 | Reset a child of the 5.07 GB parent from the parent, until a new connection sees the parent's new rows | median 3.05 s (7 runs, 2.88 to 3.10 s); child's own rows gone, host unchanged, 7 of 7 |
 | Branch of the 5.07 GB parent from a timestamp before a 1,000-row insert, request to first query | median 2.42 s (7 runs, 1.91 to 2.60 s); rows as of that time, 7 of 7 |
 | Branch of the 5.07 GB parent from now, same session as the two rows above | median 2.05 s (5 runs, 1.64 to 3.66 s) |
+| Branch of the 5.07 GB parent from a point 13 minutes back (one of the past-time points) | median 2.05 s (5 runs, 1.82 to 2.93 s); none of the 7,000 later rows, 5 of 5 |
 
 Raw samples are in `results/`; console output of the later runs is in `logs/`.
 
-The first seven rows ran early on 9 December 2026 (UTC). The last three ran later that day on a new project built by the same scripts, with the same 5.07 GB parent
+The first seven rows ran early on 9 December 2026 (UTC). The last four ran later that day on a new project built by the same scripts, with the same 5.07 GB parent
 (`results/reset-from-parent.json`, `results/branch-past-time.json`,
-`results/branch-large-same-session.json`; the branch script writes `branch-large.json`, so we
+`results/branch-large-same-session.json`, `results/branch-past-time-older.json`; the branch script writes `branch-large.json`, so we
 renamed that run's file to keep the morning results). A first reset attempt was stopped and discarded:
 its check query counted all 15 million rows, so it timed a table scan, not the reset. The
 scripts now filter on the primary key.
@@ -51,6 +52,7 @@ npm run expiry -- 3            # minutes until expires_at
 npm run idle -- 60 6           # suspend timeout in seconds, minutes to watch
 npm run reset -- 7             # reset a child of the large parent from the parent, 7 times
 npm run past -- 7              # branch the large parent from a past timestamp, 7 times
+node scripts/11-past-time-older.mjs <pointInTime> <parentMaxIdAtT> 5   # a point from the run above, later
 npm run report
 npm run cleanup                # deletes the project
 ```

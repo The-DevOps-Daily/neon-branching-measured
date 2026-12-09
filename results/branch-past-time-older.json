@@ -1,0 +1,67 @@
+{
+  "measuredAt": "2026-12-09T07:51:10.614Z",
+  "pointInTime": "2026-12-09T07:37:20.325Z",
+  "expectedMaxId": 15008000,
+  "summary": {
+    "firstQueryMs": {
+      "n": 5,
+      "min": 1816,
+      "median": 2051,
+      "p90": 2926,
+      "max": 2926
+    },
+    "allAsOfT": true
+  },
+  "samples": [
+    {
+      "run": 1,
+      "ageSeconds": 784,
+      "apiMs": 761,
+      "opsDoneMs": 1954,
+      "firstQueryMs": 2051,
+      "branchMaxId": 15008000,
+      "laterRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 2,
+      "ageSeconds": 793,
+      "apiMs": 547,
+      "opsDoneMs": 2195,
+      "firstQueryMs": 1822,
+      "branchMaxId": 15008000,
+      "laterRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 3,
+      "ageSeconds": 803,
+      "apiMs": 597,
+      "opsDoneMs": 1751,
+      "firstQueryMs": 1816,
+      "branchMaxId": 15008000,
+      "laterRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 4,
+      "ageSeconds": 813,
+      "apiMs": 570,
+      "opsDoneMs": 2684,
+      "firstQueryMs": 2926,
+      "branchMaxId": 15008000,
+      "laterRows": 0,
+      "asOfT": true
+    },
+    {
+      "run": 5,
+      "ageSeconds": 823,
+      "apiMs": 561,
+      "opsDoneMs": 2212,
+      "firstQueryMs": 2317,
+      "branchMaxId": 15008000,
+      "laterRows": 0,
+      "asOfT": true
+    }
+  ]
+}

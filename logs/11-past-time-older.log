@@ -1,0 +1,6 @@
+{"run":1,"ageSeconds":784,"apiMs":761,"opsDoneMs":1954,"firstQueryMs":2051,"branchMaxId":15008000,"laterRows":0,"asOfT":true}
+{"run":2,"ageSeconds":793,"apiMs":547,"opsDoneMs":2195,"firstQueryMs":1822,"branchMaxId":15008000,"laterRows":0,"asOfT":true}
+{"run":3,"ageSeconds":803,"apiMs":597,"opsDoneMs":1751,"firstQueryMs":1816,"branchMaxId":15008000,"laterRows":0,"asOfT":true}
+{"run":4,"ageSeconds":813,"apiMs":570,"opsDoneMs":2684,"firstQueryMs":2926,"branchMaxId":15008000,"laterRows":0,"asOfT":true}
+{"run":5,"ageSeconds":823,"apiMs":561,"opsDoneMs":2212,"firstQueryMs":2317,"branchMaxId":15008000,"laterRows":0,"asOfT":true}
+wrote ./results/branch-past-time-older.json
