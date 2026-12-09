@@ -5,19 +5,23 @@ const H = 730; // hours in a month
 
 // Scenario A: N long-lived dev branches, alive all month, each used 40 h a month
 // in about 20 sessions, with ~50 MB of changes. Scenario B: 100 preview branches a
-// month, each alive 48 h (then deleted or expired), used 4 h in 4 sessions.
+// month, each alive 48 h (then deleted or expired), used 4 h in 4 sessions, spread out so
+// that no more than 9 previews are alive at once (peak). Row and storage use stays within
+// each plan's included quotas (Turso also meters rows read and written).
 const scenarios = {
   'A: 20 long-lived': { branches: 20, aliveH: H, activeH: 40, sessions: 20, gb: 0.05 },
   'A: 100 long-lived': { branches: 100, aliveH: H, activeH: 40, sessions: 20, gb: 0.05 },
-  'B: 100 previews of 48 h': { branches: 100, aliveH: 48, activeH: 4, sessions: 4, gb: 0.05 },
+  'B: 100 previews of 48 h': { branches: 100, aliveH: 48, activeH: 4, sessions: 4, gb: 0.05, peak: 9 },
+  'B worst case: all 100 at once': { branches: 100, aliveH: 48, activeH: 4, sessions: 4, gb: 0.05, peak: 100 },
 };
 
 const services = {
   // Launch: 10 branches per project included (root counts), extra $1.50 per branch-month
   // metered hourly, $0.106 per CU-hour, $0.35 per GB-month, scale to zero after 5 min.
   'Neon Launch, 0.25 CU': (s) => {
-    const concurrent = (s.branches * s.aliveH) / H + 1; // average branches alive, plus the root
-    const extraBranchMonths = Math.max(0, concurrent - 10);
+    // Extra branch-hours: branches alive beyond the 10 included (the root counts), each hour.
+    const alive = s.peak ?? s.branches;
+    const extraBranchMonths = (Math.max(0, alive + 1 - 10) * Math.min(s.aliveH, H)) / H;
     const cuHours = 0.25 * (s.activeH + s.sessions * (5 / 60));
     const storage = s.branches * s.gb * (s.aliveH / H) * 0.35;
     return extraBranchMonths * 1.5 + s.branches * cuHours * 0.106 + storage;
@@ -56,7 +60,7 @@ function turso(dbs, gb) {
   return Math.round(Math.min(...plans) * 100) / 100;
 }
 for (const [sc, s] of Object.entries(scenarios)) {
-  const dbs = Math.ceil((s.branches * s.aliveH) / H) + 1;
+  const dbs = (s.peak ?? s.branches) + 1;
   console.log(`Turso, ${sc}: $${turso(dbs, 1 + dbs * s.gb)} if a branch stores only its changes, ` +
     `$${turso(dbs, dbs * 1)} if every branch is a full 1 GB copy (plan fee included)`);
 }
